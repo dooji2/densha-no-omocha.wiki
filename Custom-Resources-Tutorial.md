@@ -73,7 +73,7 @@ As for bogies, you can also have custom insets or separate bogies (front & back)
     ]
 ```
 
-### 1. Track Model Files
+### 2. Track Model Files
 
 - Place your train OBJ models anywhere you want, for this tutorial, place them in `assets/densha-no-omocha/tracks`.
 
