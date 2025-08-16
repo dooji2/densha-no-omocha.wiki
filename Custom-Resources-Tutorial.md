@@ -10,10 +10,10 @@
 ```
 {
     "your_unique_train_id": {
-        "name": "Train Display Name",
+        "name": "Train Display Name", // REQUIRED
         "length": 24, // this is the length of your OBJ model in meters
-        "icon": "densha-no-omocha:icon.png", // the icon - namespace:path - that will be used in the train list
-        "description": "A description for your train", 
+        "icon": "densha-no-omocha:icon.png", // OPTIONAL - the icon - namespace:path - that will be used in the train list
+        "description": "A description for your train", // OPTIONAL
         "flipv": true, // flips the UV coords
         "isReversed": false, // if you want to flip the model
         "heightOffset": 0.3, // unused for now, will be used for boarding (floor offset)
@@ -84,11 +84,11 @@ As for bogies, you can also have custom insets or separate bogies (front & back)
 ```
 {
     "some_cool_track": {
-        "name": "Track Display Name",
+        "name": "Track Display Name", // REQUIRED
         "model": "densha-no-omocha:rails/rail.obj", // the namespace:path to your obj
 	"repeatInterval": 1, // when can the rail part be repeated again (in meters)
-        "icon": "densha-no-omocha:rails/toy_track_preview.png", // the namespace:path to your icon that will be used in the rail list
-        "description": "A description for your track"
+        "icon": "densha-no-omocha:rails/toy_track_preview.png", // OPTIONAL - the namespace:path to your icon that will be used in the rail list
+        "description": "A description for your track" // OPTIONAL
     }
 }
 ```
